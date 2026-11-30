@@ -1,0 +1,6 @@
+print("=" *40)
+print("Welcome to procrastination Tax")
+print("Every wasted minute has a price.")
+print("=" *40)
+minutes = int(input("Enter your daily wasted minutes: "))
+print(f"Your daily procrastination tax is {minutes} minutes. ")
